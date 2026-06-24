@@ -1,0 +1,2 @@
+D:/Development/Projects/Freelancer Projects/Frequancy metter project/frequancymeter/android/app/.cxx/RelWithDebInfo/544w1t1u/x86_64/CMakeFiles/edit_cache.dir
+D:/Development/Projects/Freelancer Projects/Frequancy metter project/frequancymeter/android/app/.cxx/RelWithDebInfo/544w1t1u/x86_64/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+D:/Development/Projects/Freelancer Projects/Frequancy metter project/frequancymeter/android/app/.cxx/Debug/q1a10216/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/Development/Projects/Freelancer Projects/Frequancy metter project/frequancymeter/android/app/.cxx/Debug/q1a10216/armeabi-v7a/CMakeFiles/rebuild_cache.dir
